@@ -1,0 +1,7 @@
+*.app/
+*.zip
+.DS_Store
+*.png
+*.ips
+*.log
+.build/
